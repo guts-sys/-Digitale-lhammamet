@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIGITALE HAMMAMET | TikTok & Instagram Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/a2cbbcba05.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <style>
+      :root {
+        --primary: #ff0050;
+        --secondary: #25f4ee;
+        --insta: linear-gradient(
+          45deg,
+          #feda75,
+          #fa7e1e,
+          #d62976,
+          #962fbf,
+          #4f5bd5
+        );
+        --bg1: #0b0c10;
+        --bg2: #1f2833;
+        --fg: #f1f1f1;
+        --radius: 12px;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        color: var(--fg);
+        overflow-x: hidden;
+        background: radial-gradient(circle at top, var(--bg2), var(--bg1));
+        position: relative;
+        transition: background 1s ease;
+      }
+
+      .stars {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: transparent
+          url("https://www.transparenttextures.com/patterns/stardust.png")
+          repeat;
+        opacity: 0.25;
+        animation: twinkle 6s infinite alternate;
+        z-index: 0;
+      }
+
+      @keyframes twinkle {
+        from {
+          opacity: 0.2;
+        }
+        to {
+          opacity: 0.4;
+        }
+      }
+
+      header {
+        text-align: center;
+        padding: 2rem 1rem;
+        background: linear-gradient(135deg, #ffffff, #a5d8ff);
+        color: #0b0c10;
+        letter-spacing: 1px;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+        position: relative;
+        z-index: 2;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 2.2rem;
+      }
+
+      p {
+        color: #0b0c10;
+      }
+
+      .services {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+        padding: 3rem 1rem;
+        position: relative;
+        z-index: 2;
+      }
+
+      /* social bar */
+      .social-bar {
+        display: flex;
+        flex-direction: row;
+        gap: 1.2rem;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        left: 2rem;
+        top: 3rem;
+        z-index: 3;
+      }
+
+      .social-bar a {
+        color: var(--fg);
+        font-size: 1.8rem;
+        transition: transform 0.3s ease, color 0.3s ease;
+      }
+
+      .social-bar a:hover {
+        transform: scale(1.2);
+        color: var(--secondary);
+      }
+
+      .service {
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: var(--radius);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        padding: 1.8rem 1.5rem;
+        width: 320px;
+        text-align: center;
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: transform 0.5s ease, box-shadow 0.5s ease;
+      }
+
+      .service:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 0 30px rgba(37, 244, 238, 0.3);
+      }
+
+      .service i {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        text-shadow: 0 0 10px var(--secondary);
+      }
+
+      .options {
+        margin-top: 1rem;
+        text-align: left;
+      }
+
+      .option {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: rgba(255, 255, 255, 0.07);
+        border-radius: var(--radius);
+        margin: 0.4rem 0;
+        padding: 0.6rem 1rem;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        color: var(--fg);
+        text-decoration: none;
+      }
+
+      .option:hover {
+        background: rgba(37, 244, 238, 0.2);
+        transform: scale(1.04);
+      }
+
+      .flag {
+        width: 22px;
+        border-radius: 4px;
+        margin-right: 8px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        background: rgba(0, 0, 0, 0.6);
+        color: #bbb;
+        font-size: 0.9rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        z-index: 2;
+        position: relative;
+      }
+
+      .tiktok {
+        color: var(--primary);
+        text-shadow: 0 0 12px var(--primary);
+      }
+
+      .instagram {
+        background: var(--insta);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="stars"></div>
+
+    <header>
+      <h1>🌌<strong> أحنا ديجيتال الحمامات </strong></h1>
+      <p>Boostez votre présence sous le ciel étoilé 🚀</p>
+    </header>
+
+    <section class="services">
+      <!-- Social bar -->
+      <div class="social-bar">
+        <a
+          href="https://www.instagram.com/saifeddine_hajri?igsh=YnM0aWd3a2plY3dz"
+          target="_blank"
+          title="Instagram"
+        >
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a
+          href="https://www.facebook.com/share/17PPDsUDF4/"
+          target="_blank"
+          title="Facebook"
+        >
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="mailto:hajriseife@gmail.com" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://wa.me/97274151" target="_blank" title="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+
+      <!-- Comptes TikTok -->
+      <div class="service">
+        <i class="fab fa-tiktok tiktok"></i>
+        <h2>Comptes TikTok</h2>
+        <div class="options">
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/gb.png" class="flag" alt="UK" />
+              🇬🇧 England — Standard
+            </div>
+            <strong>40 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/gb.png" class="flag" alt="UK" />
+              🇬🇧 England — Golden ✨
+            </div>
+            <strong>100 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/fr.png" class="flag" alt="FR" />
+              🇫🇷 France — Standard
+            </div>
+            <strong>60 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/fr.png" class="flag" alt="FR" />
+              🇫🇷 France — Golden ✨
+            </div>
+            <strong>120 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/de.png" class="flag" alt="DE" />
+              🇩🇪 Germany — Standard
+            </div>
+            <strong>80 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/de.png" class="flag" alt="DE" />
+              🇩🇪 Germany — Golden ✨
+            </div>
+            <strong>150 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/it.png" class="flag" alt="IT" />
+              🇮🇹 Italy — Standard
+            </div>
+            <strong>100 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/it.png" class="flag" alt="IT" />
+              🇮🇹 Italy — Golden ✨
+            </div>
+            <strong>200 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/br.png" class="flag" alt="BR" />
+              🇧🇷 Brazil — Standard
+            </div>
+            <strong>250 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/br.png" class="flag" alt="BR" />
+              🇧🇷 Brazil — Golden ✨
+            </div>
+            <strong>500 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/kr.png" class="flag" alt="KR" />
+              🇰🇷 South Korea — Standard
+            </div>
+            <strong>500 DT</strong>
+          </a>
+          <a class="option" href="https://wa.me/97274151" target="_blank">
+            <div>
+              <img src="https://flagcdn.com/w20/kr.png" class="flag" alt="KR" />
+              🇰🇷 South Korea — Golden ✨
+            </div>
+            <strong>1 000 DT</strong>
+          </a>
+        </div>
+      </div>
+
+      <!-- Sponsoring TikTok -->
+      <div class="service">
+        <i class="fab fa-tiktok tiktok"></i>
+        <h2>Sponsoring TikTok</h2>
+        <div class="options">
+          <a class="option" href="https://wa.me/97274151" target="_blank"
+            ><span>1 jour</span><strong>40 DT</strong></a
+          >
+          <a class="option" href="https://wa.me/97274151" target="_blank"
+            ><span>2 jours</span><strong>80 DT</strong></a
+          >
+          <a class="option" href="https://wa.me/97274151" target="_blank"
+            ><span>3 jours</span><strong>120 DT</strong></a
+          >
+          <a class="option" href="https://wa.me/97274151" target="_blank"
+            ><span>10 jours</span><strong>400 DT</strong></a
+          >
+          <a class="option" href="https://wa.me/97274151" target="_blank"
+            ><span>A VIE ∞</span><strong>700 DT</strong></a
+          >
+        </div>
+      </div>
+
+      <!-- Instagram Services -->
+      <div class="service">
+        <i class="fab fa-instagram instagram"></i>
+        <h2>Services Instagram</h2>
+        <div class="options">
+          <a class="option" href="https://wa.me/97274151" target="_blank"
+            ><span>Vérification du compte</span><strong>50 DT / mois</strong></a
+          >
+          <a class="option" href="https://wa.me/97274151" target="_blank"
+            ><span>3 mois</span><strong>130 DT</strong></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>© AHNA DIGITALE HAMMAMET — ✨</footer>
+  </body>
+</html>
